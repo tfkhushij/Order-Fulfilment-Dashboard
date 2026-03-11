@@ -1,40 +1,43 @@
-# FMCG Sales Performance Dashboard
+# Ajio — Order Fulfillment & Delivery (Pan India)
 
-## Project Overview
+## Project Overview  
+This interactive dashboard offers detailed operational insights into Ajio’s e-commerce order fulfillment and delivery processes across India. Built using Tableau, the visualization decodes logistical KPIs, delivery performance, and regional order trends, enabling intuitive business monitoring through clean and dynamic visual analytics.
 
-This project presents a comprehensive, interactive Sales Analytics Dashboard developed using Tableau Public, focusing on the sales performance of FMCG products across D-Mart retail outlets. The dashboard has been meticulously designed to visualize essential business metrics, including sales trends, regional market share, product movement analysis, and category-wise revenue distribution. The primary objective is to equip business decision-makers with actionable, data-driven insights to optimize inventory management, pricing strategy, and regional operations.
+---
 
-## Key Features
-- Overall Sales Trend and Forecast: A visual representation of monthly sales performance over time, supplemented with a predictive forecast model to anticipate future revenue trends.
-- Region-wise Sales Analysis: Comparative evaluation of sales performance across multiple regions to identify high-performing territories and potential areas for growth.
-- Product-wise and Category-wise Sales Performance: In-depth analysis of fast- and slow-moving FMCG products, facilitating a granular understanding of market demand and consumer preferences.
-- Top 5 Products by Sales: A dynamically generated bar chart highlighting the highest grossing product categories, supporting strategic product portfolio optimization.
-- Interactive Filters: Region, category, and store-type filters allowing users to segment data and derive tailored insights based on specific business contexts.
-- KPI Indicators: Inclusion of critical performance metrics such as Total Revenue, providing an executive summary of overall business performance.
+## Objectives  
 
-## Data Source
+- Analyze **approval time**, **processing time**, and **average delivery time** trends across the order lifecycle.
+- Track **on-time vs late delivery performance** to assess operational reliability.
+- Visualize **order volume distribution across Indian states** through a dynamic geographic map.
+- Examine the distribution of **order status categories** to monitor pipeline flow and identify potential bottlenecks.
 
-The dataset utilized in this project is a synthetic mock dataset, generated exclusively for academic, analytical, and demonstrative purposes.
-Disclaimer: This data does not correspond to actual financial or operational figures of D-Mart or its affiliates.
+---
 
-## Tools & Technologies
-- Tableau Public for interactive data visualization and dashboard development
-- Microsoft Excel for initial data preprocessing and structuring
-- Application of data visualization and business analytics best practices for dashboard design and information storytelling
+## Key Features  
 
-## Project Workflow
-- Data Preparation: Cleaning and structuring of the mock FMCG sales dataset in Microsoft Excel.
-- Data Integration: Importing the prepared dataset into Tableau Public for visualization.
-- Visualization Development: Creation of various chart types including line charts, bar charts, pie charts, scatter plots, and KPI cards.
-- Dashboard Design: Assembling visualizations into a cohesive, interactive dashboard layout with dynamic filters and forecast models.
-- Publishing and Deployment: Publishing the finalized dashboard on Tableau Public for public access and professional demonstration.
+- **Time Series Analysis** for average approval and delivery durations.
+- **Processing Time Distribution** across various intervals to identify outliers and peak delays.
+- **Regional Order Volume Map** highlighting state-wise order distribution and delivery performance.
+- **Order Status Breakdown** through bar and pie charts for operational clarity.
+- Comprehensive **on-time vs late delivery metrics** with clear proportions.
+- All metrics and trends dynamically linked with tooltips for contextual details.
 
-## Purpose and Value
-This project is a demonstration of the candidate’s proficiency in:
-- Retail business analytics and sales performance analysis for FMCG operations
-- Data visualization and dashboard development using Tableau Public
-- End-to-end business intelligence workflow management, from data preparation to visualization deployment
-- It exemplifies the practical application of data visualization and business analytics tools in transforming raw sales data into actionable business insights, supporting informed managerial decisions in a retail context.
+---
+
+## Tools & Technologies  
+
+- **Tableau Public**
+- **Sample Mock Dataset (Simulated)**
+- **Geo-visualization and KPI Dashboards**
+
+---
+
+## Disclaimer  
+
+*The dataset used in this dashboard is mock data curated exclusively for visualization and analysis practice. It bears no relation to Ajio’s real-world figures or commercial operations.*
+
+---
 
 ## Project Link
-[D-Mart FMCG Sales Analytics Dashboard](https://public.tableau.com/app/profile/srajan.mishra/viz/FMCGProject_17525151243600/Dashboard1?publish=yes)
+[Ajio Order Fulfilment & Delivery Dashboard](https://public.tableau.com/app/profile/srajan.mishra/viz/EcommerceDataset_17525263642090/Dashboard1?publish=yes)
